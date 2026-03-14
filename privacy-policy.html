@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BuyShield – Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.7;
+      padding: 40px 20px 80px;
+    }
+
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+
+    .logo {
+      width: 44px;
+      height: 44px;
+      background: #0f172a;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #34d399;
+    }
+
+    .header-text h1 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.3px;
+    }
+
+    .header-text p {
+      font-size: 13px;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    /* Meta */
+    .meta {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
+
+    .meta-item {
+      font-size: 12px;
+      color: #64748b;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .meta-item strong { color: #334155; }
+
+    /* Summary box */
+    .summary-box {
+      background: #ecfdf5;
+      border: 1px solid #6ee7b7;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 40px;
+    }
+
+    .summary-box h2 {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #065f46;
+      margin-bottom: 10px;
+    }
+
+    .summary-box ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .summary-box ul li {
+      font-size: 13px;
+      color: #064e3b;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .summary-box ul li::before {
+      content: '✓';
+      color: #10b981;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 36px;
+    }
+
+    .section h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .section h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #334155;
+      margin: 16px 0 8px;
+    }
+
+    .section p {
+      font-size: 14px;
+      color: #475569;
+      margin-bottom: 10px;
+    }
+
+    .section ul, .section ol {
+      padding-left: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .section ul li, .section ol li {
+      font-size: 14px;
+      color: #475569;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .section ul li::before {
+      content: '–';
+      color: #94a3b8;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .section ol {
+      counter-reset: ol-counter;
+    }
+
+    .section ol li {
+      counter-increment: ol-counter;
+    }
+
+    .section ol li::before {
+      content: counter(ol-counter) '.';
+      color: #34d399;
+      font-weight: 700;
+      flex-shrink: 0;
+      min-width: 18px;
+      margin-top: 1px;
+    }
+
+    .section ul li strong, .section ol li strong {
+      color: #1e293b;
+    }
+
+    /* Permissions table */
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-top: 4px;
+    }
+
+    .perm-table thead tr {
+      background: #f1f5f9;
+    }
+
+    .perm-table th {
+      text-align: left;
+      padding: 9px 12px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #64748b;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .perm-table td {
+      padding: 9px 12px;
+      color: #475569;
+      border-bottom: 1px solid #f1f5f9;
+      vertical-align: top;
+    }
+
+    .perm-table td:first-child {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 12px;
+      color: #0f172a;
+      white-space: nowrap;
+    }
+
+    .perm-table tr:last-child td { border-bottom: none; }
+
+    /* No-collect box */
+    .no-collect {
+      background: #fef2f2;
+      border: 1px solid #fca5a5;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 12px;
+    }
+
+    .no-collect p {
+      font-size: 13px;
+      font-weight: 600;
+      color: #991b1b;
+      margin-bottom: 8px;
+    }
+
+    .no-collect ul li::before { color: #ef4444; content: '✕'; }
+    .no-collect ul li { color: #7f1d1d; }
+
+    /* Contact box */
+    .contact-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+
+    .contact-box p {
+      font-size: 14px;
+      color: #475569;
+      margin: 0;
+    }
+
+    .contact-box a {
+      color: #10b981;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-box a:hover { text-decoration: underline; }
+
+    /* Footer */
+    .footer {
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 12px;
+      color: #94a3b8;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .perm-table td:first-child { white-space: normal; }
+      .meta { flex-direction: column; gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <svg width="26" height="26" viewBox="0 0 128 128" fill="none">
+          <path d="M64 8 L112 28 L112 60 C112 90 90 112 64 120 C38 112 16 90 16 60 L16 28 Z" fill="currentColor" opacity="0.25" stroke="currentColor" stroke-width="6"/>
+          <circle cx="58" cy="58" r="18" fill="none" stroke="currentColor" stroke-width="5"/>
+          <line x1="72" y1="72" x2="88" y2="88" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="header-text">
+        <h1>BuyShield – Privacy Policy</h1>
+        <p>Product Safety &amp; Review Intelligence Chrome Extension</p>
+      </div>
+    </div>
+
+    <!-- Meta -->
+    <div class="meta">
+      <div class="meta-item"><strong>Last updated:</strong> March 14, 2026</div>
+      <div class="meta-item"><strong>Contact:</strong> helpfulextensions@gmail.com</div>
+      <div class="meta-item"><strong>Version:</strong> 1.1.6</div>
+    </div>
+
+    <!-- Plain-English Summary -->
+    <div class="summary-box">
+      <h2>Plain-English Summary</h2>
+      <ul>
+        <li>BuyShield does not collect, store, or transmit any personal data to our servers.</li>
+        <li>All analysis history and settings are stored locally in your browser only.</li>
+        <li>Your Gemini API key is stored locally and sent only to Google's own API — never to us.</li>
+        <li>We do not track your browsing, sell data, or use analytics.</li>
+        <li>You can delete all data at any time from the Settings page.</li>
+      </ul>
+    </div>
+
+    <!-- 1. What BuyShield Does -->
+    <div class="section">
+      <h2>1. What BuyShield Does</h2>
+      <p>
+        BuyShield is a Chrome extension that analyzes Amazon product pages to help buyers make informed purchase decisions.
+        When you visit an Amazon product page, BuyShield reads publicly visible page data (product title, reviews, ratings, seller information)
+        and uses heuristic algorithms and optionally Google's Gemini AI to generate a trust score and safety summary.
+      </p>
+      <p>
+        BuyShield operates on the following Amazon storefronts: amazon.com, amazon.co.uk, amazon.ca, amazon.com.au,
+        amazon.de, amazon.fr, amazon.it, amazon.es, amazon.co.jp, amazon.in, amazon.com.br, amazon.com.mx,
+        amazon.sg, amazon.ae, amazon.sa, amazon.nl, amazon.pl, amazon.se, amazon.com.be, and amazon.eg.
+      </p>
+    </div>
+
+    <!-- 2. Data We Collect -->
+    <div class="section">
+      <h2>2. Data We Collect and How It Is Used</h2>
+
+      <h3>Data collected from Amazon product pages</h3>
+      <ul>
+        <li><strong>Product information:</strong> title, ASIN, price, overall rating, review count, rating breakdown, Best Seller Rank, listing date, seller name, and fulfilment method. This data is read from the page you are already viewing and is used solely to generate the trust score displayed to you.</li>
+        <li><strong>Review text samples:</strong> up to 20 publicly visible review titles and bodies from the current page. Used only to generate the AI analysis. Never stored beyond the current session cache (cleared within 10 minutes).</li>
+        <li><strong>Analysis results:</strong> trust scores, verdict labels, and heuristic breakdowns. Stored locally in your browser via <code>chrome.storage.local</code> to power the history and tracking features. Never transmitted to any server.</li>
+        <li><strong>Tracked product list:</strong> ASINs and titles of products you explicitly choose to track. Stored locally only.</li>
+        <li><strong>Extension settings:</strong> preferences such as auto-analyse toggle and badge display. Stored locally only.</li>
+        <li><strong>Install ID:</strong> a randomly generated UUID created on first install, stored locally. Used only to manage freemium usage counts if a Cloudflare Worker proxy is deployed. Not linked to any personal identity.</li>
+      </ul>
+
+      <div class="no-collect">
+        <p>We do NOT collect any of the following:</p>
+        <ul>
+          <li>Your name, email address, or any contact information</li>
+          <li>Amazon account credentials or login information</li>
+          <li>Purchase history or order data</li>
+          <li>Browsing activity outside Amazon product pages</li>
+          <li>Any data from non-Amazon websites</li>
+          <li>Device identifiers, IP addresses, or location data</li>
+          <li>Crash reports or usage analytics</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 3. Data Storage -->
+    <div class="section">
+      <h2>3. Data Storage</h2>
+      <p>
+        All data collected by BuyShield is stored exclusively in your browser using Chrome's
+        <code>chrome.storage.local</code> API. This storage is:
+      </p>
+      <ul>
+        <li>Local to your device — it never leaves your browser.</li>
+        <li>Isolated to BuyShield — no other extension or website can access it.</li>
+        <li>Retained until you clear it via Settings or uninstall the extension.</li>
+      </ul>
+      <p>
+        BuyShield does not operate any servers or databases. We have no ability to access, retrieve,
+        or view any data stored in your browser.
+      </p>
+    </div>
+
+    <!-- 4. Third-Party Services -->
+    <div class="section">
+      <h2>4. Third-Party Services</h2>
+
+      <h3>Google Gemini API (optional)</h3>
+      <p>
+        If you provide a Gemini API key in Settings, BuyShield will send product data
+        (title, ratings, and a sample of review text from the current page) to the
+        Google Generative Language API for AI-powered analysis.
+      </p>
+      <ul>
+        <li>Your API key is stored locally in your browser and transmitted directly to Google's API endpoint (<code>generativelanguage.googleapis.com</code>). BuyShield never receives, logs, or has access to your API key.</li>
+        <li>Data sent to Google is subject to <a href="https://ai.google.dev/terms" target="_blank" rel="noopener">Google's Generative AI Terms of Service</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+        <li>Providing a Gemini API key is entirely optional. BuyShield's heuristic scoring works fully without it.</li>
+      </ul>
+
+      <h3>Cloudflare Workers (production proxy — optional)</h3>
+      <p>
+        In a production deployment, BuyShield may route Gemini API calls through a Cloudflare Worker proxy.
+        In this case, the product data described above is sent to the proxy, which forwards it to Google's API.
+        The proxy does not log, store, or share any product data. Usage counts (tied only to the anonymous install ID)
+        may be stored in Cloudflare KV to enforce freemium limits.
+      </p>
+    </div>
+
+    <!-- 5. Permissions -->
+    <div class="section">
+      <h2>5. Chrome Permissions Explained</h2>
+      <p>BuyShield requests only the permissions necessary for its core functionality:</p>
+      <table class="perm-table">
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Why It Is Required</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>storage</td>
+            <td>Store analysis history, tracked products, and settings locally in your browser.</td>
+          </tr>
+          <tr>
+            <td>activeTab</td>
+            <td>Read the Amazon product page you are currently viewing to extract product data for analysis.</td>
+          </tr>
+          <tr>
+            <td>tabs</td>
+            <td>Query the current tab URL to confirm you are on an Amazon product page before running analysis.</td>
+          </tr>
+          <tr>
+            <td>scripting</td>
+            <td>Inject the BuyShield badge and analysis overlay into Amazon product pages.</td>
+          </tr>
+          <tr>
+            <td>alarms</td>
+            <td>Reserved for future background re-scan alerts. Not currently active.</td>
+          </tr>
+          <tr>
+            <td>clipboardWrite</td>
+            <td>Copy the contact email address to your clipboard when using the waitlist feature, as a fallback if your email client is not configured.</td>
+          </tr>
+          <tr>
+            <td>host_permissions (Amazon domains)</td>
+            <td>Allow BuyShield's content script to run on Amazon product pages across all supported storefronts listed in Section 1.</td>
+          </tr>
+          <tr>
+            <td>host_permissions (generativelanguage.googleapis.com)</td>
+            <td>Allow the extension to send product data to Google's Gemini API when you have provided an API key.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 6. Data Sharing -->
+    <div class="section">
+      <h2>6. Data Sharing and Sale</h2>
+      <p>
+        BuyShield does not sell, rent, share, or otherwise transfer any user data to third parties.
+        The only external data transmission is the optional, user-initiated sending of product data
+        to Google's Gemini API (described in Section 4). No advertising networks, analytics providers,
+        or data brokers receive any information from BuyShield.
+      </p>
+    </div>
+
+    <!-- 7. Data Deletion -->
+    <div class="section">
+      <h2>7. Your Rights and Data Deletion</h2>
+      <p>You have full control over all data BuyShield stores. You can delete it at any time:</p>
+      <ol>
+        <li>Open the BuyShield extension and click the settings icon.</li>
+        <li>Scroll to the <strong>Data</strong> section.</li>
+        <li>Click <strong>Clear All Data</strong> to permanently delete all locally stored analysis history, tracked products, settings, and the install ID.</li>
+      </ol>
+      <p>
+        Uninstalling the extension from Chrome also permanently removes all associated data from your browser.
+      </p>
+      <p>
+        Because we do not operate servers or hold any user data ourselves, there is no remote data to request deletion of.
+      </p>
+    </div>
+
+    <!-- 8. Children -->
+    <div class="section">
+      <h2>8. Children's Privacy</h2>
+      <p>
+        BuyShield is not directed at children under the age of 13. We do not knowingly collect any
+        information from children. If you believe a child has used this extension and you have concerns,
+        please contact us at the address below.
+      </p>
+    </div>
+
+    <!-- 9. Changes -->
+    <div class="section">
+      <h2>9. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy when adding new features or in response to changes in applicable law.
+        When we do, the <strong>Last updated</strong> date at the top of this page will be revised.
+        Continued use of BuyShield after a policy update constitutes acceptance of the updated policy.
+        We encourage you to review this policy periodically.
+      </p>
+    </div>
+
+    <!-- 10. Contact -->
+    <div class="section">
+      <h2>10. Contact</h2>
+      <div class="contact-box">
+        <p>
+          For questions, concerns, or requests related to this Privacy Policy, please contact us at:
+          <br><br>
+          <a href="mailto:helpfulextensions@gmail.com">helpfulextensions@gmail.com</a>
+          <br><br>
+          We aim to respond within 5 business days.
+        </p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>BuyShield – Product Safety &amp; Review Intelligence &nbsp;|&nbsp; &copy; 2026 Helpful Extensions &nbsp;|&nbsp; <a href="mailto:helpfulextensions@gmail.com" style="color:#94a3b8;">helpfulextensions@gmail.com</a></p>
+    </div>
+
+  </div>
+</body>
+</html>
